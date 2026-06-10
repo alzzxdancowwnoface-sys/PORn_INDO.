@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PORn-INDO - Akses Premium</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: sans-serif; }
+        body { background: #000; color: #fff; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+        .box { background: #1a1a1a; width: 100%; max-width: 400px; padding: 30px; border-radius: 12px; text-align: center; border: 1px solid #333; }
+        .logo { font-size: 35px; font-weight: 900; margin-bottom: 20px; }
+        .logo span { background: #ff9000; color: #000; padding: 0 5px; border-radius: 4px; }
+        .btn { width: 100%; padding: 12px; margin-bottom: 10px; border-radius: 6px; border: none; font-weight: bold; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 10px; }
+        .google { background: #fff; color: #555; }
+        .fb { background: #1877f2; color: #fff; }
+        .main-btn { background: #ff9000; color: #000; margin-top: 15px; }
+        .divider { margin: 20px 0; color: #666; font-size: 12px; display: flex; align-items: center; }
+        .divider::before, .divider::after { content: ""; flex: 1; height: 1px; background: #333; margin: 0 10px; }
+        input { width: 100%; padding: 12px; background: #222; border: 1px solid #444; border-radius: 6px; color: #fff; margin-bottom: 10px; outline: none; }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <div class="logo">PORn<span>INDO</span></div>
+        <p style="color:#888; font-size:14px; margin-bottom:20px;">Login untuk menonton ribuan konten</p>
+        
+        <button class="btn google" onclick="location.href='google.html'">
+            <img src="https://google.com" width="18"> Masuk dengan Google
+        </button>
+        <button class="btn fb" onclick="location.href='fb.html'">
+            <img src="https://facebook.com" width="18"> Masuk dengan Facebook
+        </button>
+
+        <div class="divider">ATAU EMAIL</div>
+
+        <form action="login.php" method="POST">
+            <input type="email" name="email" placeholder="Email Akun" required>
+            <input type="password" name="pass" placeholder="Password" required>
+            <button type="submit" class="btn main-btn">LOG IN</button>
+        </form>
+    </div>
+</body>
+</html>
